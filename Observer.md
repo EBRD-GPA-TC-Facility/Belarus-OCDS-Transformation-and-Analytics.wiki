@@ -18,4 +18,4 @@
 
 _Figure 1 National Public Procurement Portal Observer Current Indicators_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Observer_figures/Belarus%20Observer_pg1.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Observer_figures/Belarus%20Observer_pg1.png)
