@@ -16,7 +16,7 @@ _Explorer_ - a public procurement reporting module accessible to all government 
 
 _Figure 1 Main dashboard_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Main%20procedure.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Main%20procedure.png)
 
 ----
 
@@ -32,7 +32,7 @@ _Figure 1 Main dashboard_
 
 _Figure 2 Procedure Stages_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Procedure%20stage.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Procedure%20stage.png)
 
 ---
 
@@ -48,7 +48,7 @@ _Figure 2 Procedure Stages_
 
 _Figure 3 Company Type_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Type%20of%20organizations.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Type%20of%20organizations.png)
 
 ----
 
@@ -64,7 +64,7 @@ _Figure 3 Company Type_
 
 _Figure 4 SME lots dashboard_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/SME.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/SME.png)
 
 ---
 
@@ -80,7 +80,7 @@ _Figure 4 SME lots dashboard_
 
 _Figure 5 Competion_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Competition.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Competition.png)
 
 ----
 
@@ -96,7 +96,7 @@ _Figure 5 Competion_
 
 _Figure 6 Non-competitive procedures, Single source procedures_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Singlesource.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Singlesource.png)
 
 ----
 
@@ -112,7 +112,7 @@ _Figure 6 Non-competitive procedures, Single source procedures_
 
 _Figure 7 Request for Clarification _
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Enquiries.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Enquiries.png)
 
 ----
 
@@ -128,7 +128,7 @@ _Figure 7 Request for Clarification _
 
 _Figure 8 Re-announced procedures_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Reannonced%20procedures.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Reannonced%20procedures.png)
 
 ----
 
@@ -144,7 +144,7 @@ _Figure 8 Re-announced procedures_
 
 _Figure 9 Market analysis dashboard based on OKRB (national catalogue)_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Marketpalces%20Cards.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Marketpalces%20Cards.png)
 
 ----
 
@@ -160,7 +160,7 @@ _Figure 9 Market analysis dashboard based on OKRB (national catalogue)_
 
 _Figure 10 Margin of Preference_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Preferences.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Preferences.png)
 
 ---
 
@@ -175,4 +175,4 @@ _Figure 10 Margin of Preference_
 
 _Figure 11 Marketplaces_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Marketplaces.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Marketplaces.png)
