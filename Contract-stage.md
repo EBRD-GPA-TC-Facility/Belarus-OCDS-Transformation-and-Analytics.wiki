@@ -13,11 +13,11 @@
 
 _Figure 1 Contracts main dashboard part 1_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Contrp1.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Contrp1.png)
 
 _Figure 2 Contracts main dashboard part 2_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Contrp2.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Contrp2.png)
 
 ---
 | Dashboard title     | Country of Origin | 
@@ -32,4 +32,4 @@ _Figure 2 Contracts main dashboard part 2_
 
 _Figure 3 Country of Origin_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Geography.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Geography.png)
