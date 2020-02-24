@@ -13,7 +13,7 @@
 
 _Figure 1 Data quality dashboard_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Data%20Quality.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Data%20Quality.png)
 
 ----
 
@@ -29,7 +29,7 @@ _Figure 1 Data quality dashboard_
 
 _Figure 2 Data quality tabs_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Problematic%20tenders.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Problematic%20tenders.png)
 
 ----
 
@@ -45,7 +45,7 @@ _Figure 2 Data quality tabs_
 
 _Figure 3 Report builder dashboard_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Report%20builder.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Report%20builder.png)
 
 _Figure 4 Selection dashboard_
 
@@ -65,7 +65,7 @@ _Figure 4 Selection dashboard_
 
 _Figure 5 Obligatory reports for national enforcement agencies_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Law%20enforcement%20agiencies.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Law%20enforcement%20agiencies.png)
 
 ----
 
@@ -81,7 +81,7 @@ _Figure 5 Obligatory reports for national enforcement agencies_
 
 _Figure 6 Analytical report_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Mart%20report.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Mart%20report.png)
 
 ----
 
@@ -97,4 +97,4 @@ _Figure 6 Analytical report_
 
 _Figure 7 EEC report_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/EEC.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/EEC.png)
