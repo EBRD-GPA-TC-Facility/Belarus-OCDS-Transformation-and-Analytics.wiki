@@ -5,7 +5,7 @@
 **[Technological Solution and Implementation](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/wiki/Technological-solution)** 
 
 * [Observer](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/wiki/Observer)
-  - [Current Indicators](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/wiki/Observer)
+  - [Current Indicators](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/wiki/Observer)
   - [Statistics](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/wiki/Statistics)
   - [Data Storytelling](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/wiki/Data-Storytelling)
 * [Explorer](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/wiki/Explorer)
