@@ -12,7 +12,7 @@
 
 _Figure 1 Planning_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Planning%201.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Planning%201.png)
 
 ---
 | Dashboard title     | Planning | 
@@ -27,4 +27,4 @@ _Figure 1 Planning_
 
 _Figure 2 Planning table_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Plans%20table.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Plans%20table.png)
