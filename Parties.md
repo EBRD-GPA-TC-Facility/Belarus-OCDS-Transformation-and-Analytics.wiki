@@ -13,7 +13,7 @@
 
 _Figure 1 Buyer Profile_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Buyer%20Cards.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Buyer%20Cards.png)
 
 ----
 
@@ -29,7 +29,7 @@ _Figure 1 Buyer Profile_
 
 _Figure 2 Geography of Buyer_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/geography%20buyer.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/geography%20buyer.png)
 
 ---
 
@@ -45,7 +45,7 @@ _Figure 2 Geography of Buyer_
 
 _Figure 3 Bidder Profile_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Bidder%20profile.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Bidder%20profile.png)
 
 ----
 
@@ -61,7 +61,7 @@ _Figure 3 Bidder Profile_
 
 _Figure 4 Supplier Profile_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Supplyer%20cards.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Supplyer%20cards.png)
 
 ----
 
@@ -77,7 +77,7 @@ _Figure 4 Supplier Profile_
 
 _Figure 5 Geography of Supplier_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Geography%20supplyer.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Geography%20supplyer.png)
 
 ---
 
@@ -93,7 +93,7 @@ _Figure 5 Geography of Supplier_
 
 _Figure 6 Organiser Profile_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Organizer%20profile.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Organizer%20profile.png)
 
 ---
 
@@ -109,12 +109,12 @@ _Figure 6 Organiser Profile_
 
 _Figure 7 Bidder tab_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Bidder%20table.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Bidder%20table.png)
 
 _Figure 8 Buyer tab_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Buyer%20tab.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Buyer%20tab.png)
 
 _Figure 9 Organiser tab_
 
-![](https://github.com/DPAteam/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Organizer.png)
+![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Organizer.png)
