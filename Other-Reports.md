@@ -53,38 +53,6 @@ _Figure 4 Selection dashboard_
 
 -----
 
-| Dashboard title     | Obligatory reports for national enforcement agencies  | 
-| :---                             |:---                | 
-|Dashboard purpose/problem statement |Obligatory reports for national enforcement agencies provide information on public procurement that is required for this establishment|
-| List graphs displayed            | None | 
-| List of KPIs are visualised    | None | 
-| List of tables displayed               | Report for national enforcement agencies | 
-| Filter parameters | Year, months  | 
-| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract)| 
-| Intended user  |enforcement agency | 
-
-_Figure 5 Obligatory reports for national enforcement agencies_
-
-![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Law%20enforcement%20agiencies.png)
-
-----
-
-| Dashboard title     | Analytical report | 
-| :---                             |:---                | 
-|Dashboard purpose/problem statement |Report prepared for the Ministry of Antimonopoly Regulation and Trade (MART) and presents information about conducted procedures.|
-| List graphs displayed            | None | 
-| List of KPIs are visualised    | None | 
-| List of tables displayed               | Report for MART | 
-| Filter parameters | Year, months  | 
-| OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) * [Information on bids submitted](https://extensions.open-contracting.org/en/extensions/bids/v1.1.4/) * [Contract section](https://standard.open-contracting.org/latest/en/schema/reference/#contract)| 
-| Intended user  |professional users, the government | 
-
-_Figure 6 Analytical report_
-
-![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/Mart%20report.png)
-
-----
-
 | Dashboard title     | EEC report | 
 | :---                             |:---                | 
 |Dashboard purpose/problem statement | Eurasian Economic Commission (EEC) report dashboards provide information on public procurement that is required for ECC reports|
@@ -95,6 +63,6 @@ _Figure 6 Analytical report_
 | OCDS data required to produce the dashboard              | * [Information about participants](https://standard.open-contracting.org/latest/en/schema/reference/#parties) * [Tender section](https://standard.open-contracting.org/latest/en/schema/reference/#tender) * [Award section](https://standard.open-contracting.org/latest/en/schema/reference/#award) | 
 | Intended user  |professional users, the government | 
 
-_Figure 7 EEC report_
+_Figure 5 EEC report_
 
 ![](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/Figures/Explorer%20figures/EEC.png)
